@@ -11,7 +11,7 @@ public class Arrow : MonoBehaviour
         rigid = GetComponent<Rigidbody2D>();
     }
 
-    void Update() 
+    void Update() // git 테스트용
     {
         // 현재 화살의 날아가는 속도(방향)를 각도로 변환
         // Atan2: y속도와 x속도로 각도 계산, Rad2Deg: 라디안 → 유니티 각도
