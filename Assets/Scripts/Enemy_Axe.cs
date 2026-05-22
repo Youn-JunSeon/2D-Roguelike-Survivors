@@ -12,5 +12,7 @@ public class Enemy_Axe : Enemy
         _attackRange = 1f;
         _attackDelayTime = 0.2f;
         _attackCoolTime = 0.8f;
+
+        //git 테스트 주석
     }
 }
